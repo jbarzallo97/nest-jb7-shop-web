@@ -25,6 +25,9 @@
               "src/assets"
             ],
             "styles": [
+              "node_modules/swiper/swiper.min.css",
+              "node_modules/swiper/modules/navigation.min.css",
+              "node_modules/swiper/modules/pagination.min.css",
               "src/styles.css"
             ],
             "scripts": []
@@ -51,7 +54,13 @@
               "vendorChunk": true,
               "extractLicenses": false,
               "sourceMap": true,
-              "namedChunks": true
+              "namedChunks": true,
+              "fileReplacements": [
+                {
+                  "replace": "src/environments/environment.ts",
+                  "with": "src/environments/environment.development.ts"
+                }
+              ]
             }
           },
           "defaultConfiguration": "production"
@@ -94,5 +103,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "6c1746f1-c3e5-4b97-92c7-54c699f29615"
   }
 }

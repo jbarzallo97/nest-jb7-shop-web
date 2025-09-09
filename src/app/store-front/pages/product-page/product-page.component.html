@@ -1,0 +1,16 @@
+<div class="flex justify-center items-center h-screen" *ngIf="isLoading">
+  <span class="loading loading-spinner loading-lg"></span>
+</div>
+
+<!-- Producto -->
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3" *ngIf="!isLoading">
+
+  <product-carousel [images]="product?.images || []"></product-carousel>
+
+  <div>
+    <h2 class="text-2xl font-bold">{{ product?.title }}</h2>
+    <div class="divider"></div>
+    <p>{{ product?.description }}</p>
+  </div>
+</div>

@@ -1,0 +1,19 @@
+<div class="flex justify-center items-center">
+  <ng-container *ngIf="getPagesList().length > 0; else noPages">
+    <button
+      *ngFor="let page of getPagesList()"
+      class="join-item btn"
+      [class.btn-primary]="isActive(page)"
+      [routerLink]="[]"
+      [queryParams]="{ page: page }"
+      (click)="setActivePage(page)"
+    >
+      {{ page }}
+    </button>
+  </ng-container>
+
+  <ng-template #noPages>
+    <p>No hay páginas</p>
+  </ng-template>
+</div>
+

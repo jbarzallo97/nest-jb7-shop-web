@@ -1,0 +1,9 @@
+<div class="flex justify-center items-center h-screen" *ngIf="isLoading">
+  <span class="loading loading-spinner loading-lg"></span>
+</div>
+
+<!-- <span>{{ product | json }}</span> -->
+
+<div *ngIf="!isLoading">
+  <product-details [product]="product!"></product-details>
+</div>
